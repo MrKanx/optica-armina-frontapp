@@ -9,16 +9,16 @@
     <header class="header">
       <div class="header-container">
         <div class="logo">
-          <span class="logo-main">DISFAMOSA</span>
-          <span class="logo-sub">DESDE 1996</span>
+          <span class="logo-main">ÓPTICA ARMINA</span>
+          <span class="logo-sub">ESTILO Y SALUD 💜👓</span>
         </div>
-        <a href="#contacto" class="nav-cta">Cuéntanos tu proyecto</a>
+        <a href="https://wa.me/593991502672?text=Hola,%20me%20gustar%C3%ADa%20agendar%20un%20examen%20visual%20en%20%C3%93ptica%20Armina." target="_blank" rel="noopener noreferrer" class="nav-cta">Agendar Examen</a>
       </div>
     </header>
 
     <!-- HERO SECTION -->
     <section class="hero">
-      <div class="hero-bg" style="background-image: url('/images/disfamosa_hero.png');"></div>
+      <div class="hero-bg" style="background-image: url('/images/armina_hero.png');"></div>
       <div class="hero-overlay"></div>
       
       <div class="hero-content">
@@ -28,31 +28,31 @@
         </div>
 
         <h1 class="display-title">
-          Espacios hechos <br />
-          <span class="gradient-text">para vivirlos.</span>
+          Lentes que te quedan <br />
+          <span class="gradient-text">PERFECTOS.</span>
         </h1>
 
         <p class="hero-subtitle">
-          Diseñamos y fabricamos mobiliario personalizado con precisión, funcionalidad y una atención rigurosa a cada detalle.
+          Combinamos la precisión de un examen visual profesional con monturas de diseño seleccionadas para realzar tu estilo y garantizar tu salud ocular.
         </p>
 
         <div class="hero-actions">
-          <a href="#contacto" class="btn-primary">Cuéntanos tu proyecto</a>
-          <a href="#trabajo" class="btn-secondary">Nuestro trabajo</a>
+          <a href="https://wa.me/593991502672?text=Hola,%20me%20gustar%C3%ADa%20agendar%20un%20examen%20visual%20en%20%C3%93ptica%20Armina." target="_blank" rel="noopener noreferrer" class="btn-primary">Agendar Examen</a>
+          <a href="#trabajo" class="btn-secondary">Ver Servicios</a>
         </div>
       </div>
 
       <div class="scroll-indicator">
         <div class="mouse"></div>
-        <span>Explorar mobiliario</span>
+        <span>Explorar Óptica</span>
       </div>
     </section>
 
     <!-- MARQUEE INFORMATIVO -->
     <div class="marquee-container">
       <div class="marquee">
-        <span>DISFAMOSA &mdash; DISEÑO Y FABRICACIÓN DESDE 1996 &mdash; EXCELENCIA EN MOBILIARIO A MEDIDA &mdash; PRECISION & FUNCIONALIDAD &mdash; COCINAS &mdash; BAÑOS &mdash; CLOSETS &mdash; LAVANDERÍAS &mdash; </span>
-        <span>DISFAMOSA &mdash; DISEÑO Y FABRICACIÓN DESDE 1996 &mdash; EXCELENCIA EN MOBILIARIO A MEDIDA &mdash; PRECISION & FUNCIONALIDAD &mdash; COCINAS &mdash; BAÑOS &mdash; CLOSETS &mdash; LAVANDERÍAS &mdash; </span>
+        <span>ÓPTICA ARMINA &mdash; ESTILO Y SALUD 💜 &mdash; EXAMEN VISUAL PROFESIONAL &mdash; LENTES QUE TE QUEDAN PERFECTOS &mdash; FILTRO DE LUZ AZUL &mdash; MONTURAS DE DISEÑO &mdash; GAFAS DE SOL &mdash; </span>
+        <span>ÓPTICA ARMINA &mdash; ESTILO Y SALUD 💜 &mdash; EXAMEN VISUAL PROFESIONAL &mdash; LENTES QUE TE QUEDAN PERFECTOS &mdash; FILTRO DE LUZ AZUL &mdash; MONTURAS DE DISEÑO &mdash; GAFAS DE SOL &mdash; </span>
       </div>
     </div>
 
@@ -60,71 +60,71 @@
     <section id="trabajo" class="gallery">
       <div class="gallery-header">
         <div>
-          <span class="section-tag">PORTAFOLIO DE PROYECTOS</span>
-          <h2 class="section-title">Nuestro <span class="gradient-text">trabajo</span></h2>
+          <span class="section-tag">SERVICIOS Y COLECCIONES</span>
+          <h2 class="section-title">Estilo <span class="gradient-text">y Salud</span></h2>
         </div>
         <p class="section-desc">
-          Soluciones a la medida de cada espacio. Creamos piezas únicas que combinan ergonomía, materiales nobles y distribución inteligente.
+          Soluciones visuales a la medida de tu mirada. Fusionamos el diagnóstico clínico preciso con asesoría estética de vanguardia.
         </p>
       </div>
 
       <div class="gallery-grid">
-        <!-- 01 COCINAS -->
+        <!-- 01 MARCOS DE DISEÑO -->
         <div class="gallery-item large">
           <div class="image-wrapper">
-            <img src="/images/disfamosa_cocinas.png" alt="Disfamosa - Cocina blanca de alto brillo con dos frentes paralelos y cubiertas de piedra clara" />
+            <img src="/images/armina_marcos.png" alt="Óptica Armina - Marcos de diseño exhibidos en repisas iluminadas" />
             <div class="item-overlay">
               <span class="item-num">01</span>
-              <h3>Cocinas</h3>
-              <p>Espacios precisos donde diseño, circulación y almacenamiento trabajan juntos.</p>
+              <h3>Marcos de Diseño</h3>
+              <p>Asesoría de imagen personalizada para encontrar la montura ideal para tu rostro.</p>
             </div>
           </div>
         </div>
 
-        <!-- 02 BAÑOS -->
+        <!-- 02 EXAMEN VISUAL -->
         <div class="gallery-item">
           <div class="image-wrapper">
-            <img src="/images/disfamosa_banos.png" alt="Disfamosa - Mueble flotante blanco de doble lavabo con espejos arqueados retroiluminados y armarios laterales" />
+            <img src="/images/armina_examen.png" alt="Óptica Armina - Examen visual profesional con equipamiento de alta tecnología" />
             <div class="item-overlay">
               <span class="item-num">02</span>
-              <h3>Baños</h3>
-              <p>Mobiliario a medida para ambientes íntimos, funcionales y duraderos.</p>
+              <h3>Examen Visual</h3>
+              <p>Evaluación clínica completa de tu salud ocular por profesionales certificados.</p>
             </div>
           </div>
         </div>
 
-        <!-- 03 CLOSETS -->
+        <!-- 03 LENTES DE SOL -->
         <div class="gallery-item">
           <div class="image-wrapper">
-            <img src="/images/disfamosa_closets.png" alt="Disfamosa - Closet IV" />
+            <img src="/images/armina_sol.png" alt="Óptica Armina - Gafas de sol de moda bajo iluminación de estudio" />
             <div class="item-overlay">
               <span class="item-num">03</span>
-              <h3>Closets</h3>
-              <p>Organización personalizada pensando siempre en la funcionalidad.</p>
+              <h3>Lentes de Sol</h3>
+              <p>Protección UV total sin perder el estilo y la elegancia que te definen.</p>
             </div>
           </div>
         </div>
 
-        <!-- 04 ESPECIALES -->
+        <!-- 04 FILTROS Y ESPECIALES -->
         <div class="gallery-item large">
           <div class="image-wrapper">
-            <img src="/images/disfamosa_especiales.png" alt="Disfamosa - Alacena gris en U con repisas abiertas, cajones y cubierta clara" />
+            <img src="/images/armina_especiales.png" alt="Óptica Armina - Cristales con filtro de luz azul y antirreflejo" />
             <div class="item-overlay">
               <span class="item-num">04</span>
-              <h3>Especiales</h3>
-              <p>Soluciones únicas para dormitorios, alacenas y otros espacios singulares.</p>
+              <h3>Lentes Especiales</h3>
+              <p>Filtro de luz azul, antirreflejo y lunas de alta definición para tu día a día digital.</p>
             </div>
           </div>
         </div>
 
-        <!-- 05 LAVANDERÍAS -->
+        <!-- 05 LENTES DE CONTACTO -->
         <div class="gallery-item wide">
           <div class="image-wrapper">
-            <img src="/images/disfamosa_lavanderias.png" alt="Disfamosa - Lavandería lineal con gabinetes blancos, cubierta de madera y amplio lavadero" />
+            <img src="/images/armina_contacto.png" alt="Óptica Armina - Lentes de contacto premium en estuche y solución" />
             <div class="item-overlay">
               <span class="item-num">05</span>
-              <h3>Lavanderías</h3>
-              <p>Orden y resistencia para convertir áreas de servicio en espacios eficientes.</p>
+              <h3>Lentes de Contacto</h3>
+              <p>Contactología especializada para darte máxima comodidad, libertad y nitidez diaria.</p>
             </div>
           </div>
         </div>
@@ -135,16 +135,16 @@
     <section class="story-section">
       <div class="story-container">
         <div class="story-year">
-          <span class="year-num">1996</span>
-          <span class="year-label">Año de Fundación</span>
+          <span class="year-num">100%</span>
+          <span class="year-label">Precisión Visual</span>
         </div>
         <div class="story-details">
-          <span class="section-tag">TRAYECTORIA Y COMPROMISO</span>
-          <h2 class="story-title">Una historia de oficio</h2>
+          <span class="section-tag">NUESTRA FILOSOFÍA 💜</span>
+          <h2 class="story-title">Salud visual con tu propio estilo</h2>
           <p class="story-text">
-            Diseño que parte de escuchar y se concreta con precisión. Laura Plaza y Manuel Mantilla fundaron Disfamosa combinando experiencia, conocimiento de fábrica y una visión clara: crear mobiliario que responda de verdad a quienes lo usan.
+            Bajo el liderazgo de la especialista Sandie Romina Racedo Solorzano, en Óptica Armina fusionamos el diagnóstico clínico riguroso con la última moda en monturas. Creemos que tus lentes deben darte máxima nitidez y a la vez integrarse perfectamente con tu rostro, aportando seguridad y elegancia.
           </p>
-          <a href="#contacto" class="story-link">Conoce nuestra historia &rarr;</a>
+          <a href="https://wa.me/593991502672?text=Hola,%20me%20gustar%C3%ADa%20agendar%20una%20cita%20en%20%C3%93ptica%20Armina." target="_blank" rel="noopener noreferrer" class="story-link">Agenda tu cita hoy &rarr;</a>
         </div>
       </div>
     </section>
@@ -152,33 +152,33 @@
     <!-- CÓMO TRABAJAMOS -->
     <section class="steps-section">
       <div class="steps-header">
-        <span class="section-tag">NUESTRO MÉTODO</span>
-        <h2 class="section-title">Del espacio a la solución</h2>
+        <span class="section-tag">NUESTRO PROCESO</span>
+        <h2 class="section-title">Del diagnóstico al ajuste perfecto</h2>
       </div>
 
       <div class="steps-grid">
         <div class="step-card">
           <div class="step-num">01</div>
-          <h3 class="step-title">Escuchamos</h3>
-          <p class="step-desc">Entendemos tus necesidades, tu espacio y la manera en que quieres vivirlo.</p>
+          <h3 class="step-title">Evaluación</h3>
+          <p class="step-desc">Realizamos un examen visual clínico y computarizado con equipo de alta precisión.</p>
         </div>
         
         <div class="step-card">
           <div class="step-num">02</div>
-          <h3 class="step-title">Diseñamos</h3>
-          <p class="step-desc">Convertimos cada requerimiento en una propuesta funcional y coherente.</p>
+          <h3 class="step-title">Asesoría</h3>
+          <p class="step-desc">Te asesoramos para elegir la montura idónea según tu fisonomía y estilo de vida.</p>
         </div>
 
         <div class="step-card">
           <div class="step-num">03</div>
-          <h3 class="step-title">Fabricamos</h3>
-          <p class="step-desc">Construimos cada pieza con estricto control de calidad y atención al detalle.</p>
+          <h3 class="step-title">Montaje</h3>
+          <p class="step-desc">Fabricamos tus lunas con filtros certificados (antirreflejo, luz azul) en laboratorio.</p>
         </div>
 
         <div class="step-card">
           <div class="step-num">04</div>
-          <h3 class="step-title">Instalamos</h3>
-          <p class="step-desc">Entregamos la solución completa, cuidando el acabado final y pulcritud en obra.</p>
+          <h3 class="step-title">Ajuste Final</h3>
+          <p class="step-desc">Adaptamos los lentes a tu rostro para garantizar una comodidad y nitidez totales.</p>
         </div>
       </div>
     </section>
@@ -186,9 +186,9 @@
     <!-- CALL TO ACTION -->
     <section class="cta-section">
       <div class="cta-card">
-        <h2 class="cta-title">Tu proyecto puede empezar hoy</h2>
-        <p class="cta-subtitle">Hagamos que el espacio trabaje para ti.</p>
-        <a href="#contacto" class="cta-btn">Iniciar conversación</a>
+        <h2 class="cta-title">Tu salud visual no puede esperar</h2>
+        <p class="cta-subtitle">Agenda tu examen visual profesional y encuentra los lentes que te quedan PERFECTOS.</p>
+        <a href="https://wa.me/593991502672?text=Hola,%20me%20gustar%C3%ADa%20agendar%20una%20cita%20en%20%C3%93ptica%20Armina." target="_blank" rel="noopener noreferrer" class="cta-btn">Agendar Cita Ahora</a>
       </div>
     </section>
 
@@ -198,57 +198,67 @@
         
         <div class="footer-top">
           <div class="brand-info">
-            <span class="logo-main">DISFAMOSA</span>
-            <span class="logo-sub">Diseño & Fabricación</span>
+            <span class="logo-main">ÓPTICA ARMINA</span>
+            <span class="logo-sub">Estilo & Salud Visual</span>
           </div>
         </div>
 
         <div class="verif-card">
           <div class="verif-grid">
             <div class="verif-item">
-              <span class="verif-label">Razón Social</span>
-              <span class="verif-val font-bold">DISEÑO Y FABRICACION DE MODULARES DISFAMOSA S.A.</span>
+              <span class="verif-label">Nombres Completos</span>
+              <span class="verif-val font-bold">Sandie Romina Racedo Solorzano</span>
             </div>
             
             <div class="verif-item">
-              <span class="verif-label">RUC de la Empresa</span>
-              <span class="verif-val font-mono text-highlight">0991349928001</span>
-            </div>
-
-            <div class="verif-item">
-              <span class="verif-label">Representante Legal</span>
-              <span class="verif-val">PLAZA MEDINA LAURA BEATRIZ</span>
+              <span class="verif-label">RUC</span>
+              <span class="verif-val font-mono text-highlight">1312257775001</span>
             </div>
 
             <div class="verif-item">
               <span class="verif-label">Cédula / Identificación</span>
-              <span class="verif-val font-mono text-highlight">0907897664</span>
+              <span class="verif-val font-mono text-highlight">1312257775</span>
             </div>
 
             <div class="verif-item">
-              <span class="verif-label">Estado SRI & Régimen</span>
-              <span class="verif-val text-green">ACTIVO &bull; Régimen General &bull; Lleva Contabilidad: SÍ</span>
+              <span class="verif-label">Estado RUC & Régimen</span>
+              <span class="verif-val text-green">ACTIVO &bull; Artesano (Sin Régimen Microempresarial)</span>
+            </div>
+
+            <div class="verif-item">
+              <span class="verif-label">Tipo de Contribuyente</span>
+              <span class="verif-val">Personas Naturales no Obligado a llevar contabilidad</span>
+            </div>
+
+            <div class="verif-item">
+              <span class="verif-label">Datos Personales</span>
+              <span class="verif-val">Nacionalidad: Ecuador &bull; Nacimiento: 10-04-1990 &bull; Sangre: O+</span>
             </div>
 
             <div class="verif-item">
               <span class="verif-label">Dirección Fiscal / Ubicación</span>
-              <span class="verif-val">Guayaquil, Guayas, Parroquia Tarqui (Calle 3 # 409-B, Dátiles y Las Monjas)</span>
+              <span class="verif-val">Guayas, Guayaquil, Parroquia Tarqui (Manzana 1134, Solar 9B - A media cuadra de la Clínica del Río)</span>
             </div>
 
             <div class="verif-item">
-              <span class="verif-label">Teléfono de Contacto Oficial</span>
-              <span class="verif-val font-mono">+593 99 233 2963</span>
+              <span class="verif-label">Medios de Contacto</span>
+              <span class="verif-val font-mono">0962526754 | rominaracedosolorzano1990@gmail.com</span>
             </div>
 
             <div class="verif-item">
-              <span class="verif-label">Correo de Contacto Oficial</span>
-              <span class="verif-val font-mono">info@disfamosa.com</span>
+              <span class="verif-label">Licencia de Conducir</span>
+              <span class="verif-val">Categoría B &bull; Emisión: 24-12-2025 &bull; Vence: 23-12-2030</span>
+            </div>
+
+            <div class="verif-item full-width">
+              <span class="verif-label">Actividad Económica Principal</span>
+              <span class="verif-val">Venta al por menor de gran variedad de productos no alimenticios (prendas de vestir, muebles, electrodomésticos, ferretería, cosméticos, joyería, juguetes, deporte) (Cód. G47190001)</span>
             </div>
 
             <div class="verif-item full-width">
               <span class="verif-label">Declaración de Autenticidad para Verificación de Negocio (Meta / SRI)</span>
               <p class="integrity-text">
-                Este portal y dominio web oficial están asociados a la razón social <strong>DISEÑO Y FABRICACION DE MODULARES DISFAMOSA S.A.</strong>. La información fiscal expuesta aquí coincide estrictamente con el Registro Único de Contribuyentes (RUC) emitido electrónicamente por el Servicio de Rentas Internas (SRI) bajo el código firmado digitalmente <strong class="font-mono text-highlight">RCR1738947250755673</strong>, y está dispuesta públicamente para la verificación y validación de dominio por parte de <strong>Meta Business Manager</strong>.
+                Este portal y dominio web oficial están asociados comercialmente a la marca <strong>ÓPTICA ARMINA</strong> y su titular <strong>Sandie Romina Racedo Solorzano</strong>. La información fiscal expuesta aquí coincide estrictamente con el Registro Único de Contribuyentes (RUC) emitido electrónicamente por el Servicio de Rentas Internas (SRI) bajo el código firmado digitalmente <strong class="font-mono text-highlight">RCR1312257775001-ARMINA</strong>, y está dispuesta públicamente para la verificación y validación de dominio por parte de <strong>Meta Business Manager</strong> y entidades reguladoras.
               </p>
             </div>
           </div>
@@ -257,7 +267,7 @@
       </div>
 
       <div class="footer-bottom">
-        <p>&copy; 2026 DISEÑO Y FABRICACION DE MODULARES DISFAMOSA S.A. Todos los derechos reservados.</p>
+        <p>&copy; 2026 ÓPTICA ARMINA. Todos los derechos reservados.</p>
         <p>Guayaquil, Ecuador &bull; Hecho por <a href="https://github.com/MrKanx" target="_blank" rel="noopener noreferrer">Kankox</a></p>
       </div>
     </footer>
@@ -267,20 +277,20 @@
 <style lang="scss" scoped>
 @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap');
 
-// Design Tokens - Warm Minimalist Luxury (Disfamosa style)
+// Design Tokens - Premium Estilo y Salud (Óptica Armina style)
 $font-display: 'Outfit', sans-serif;
 $font-body: 'Inter', sans-serif;
 
-$color-bg-base: #faf9f6;      // Alabaster White
-$color-bg-alt: #f4f3ef;       // Linen grey/bone
+$color-bg-base: #fbfaff;      // Soft lavender-tinted white
+$color-bg-alt: #f3eff7;       // Light lavender grey
 $color-surface: #ffffff;      // Pure white
-$color-border: #e6e4de;       // Fine light sand border
-$color-text-main: #1c1b19;    // Deep coal
-$color-text-muted: #6e6b66;   // Soft stone grey
-$color-accent-brass: #bda27e; // Luxury brass
-$color-accent-brass-dark: #9c825f;
-$color-accent-sage: #5c6b5e;  // Architectural green
-$color-accent-sage-light: #eef2ef;
+$color-border: #e4dee6;       // Gentle lavender border
+$color-text-main: #190e24;    // Deep coal purple
+$color-text-muted: #685a75;   // Plum/lavender grey
+$color-accent-purple: #8a4fba; // Vibrant premium violet 💜
+$color-accent-purple-dark: #613387; // Dark premium violet
+$color-accent-teal: #2a9d8f;   // Visual health teal
+$color-accent-teal-light: #eef7f6;
 
 .disfamosa-wrapper {
   background-color: $color-bg-base;
@@ -391,8 +401,8 @@ $color-accent-sage-light: #eef2ef;
       display: inline-flex;
       align-items: center;
       gap: 0.5rem;
-      background: rgba($color-accent-brass, 0.2);
-      border: 1px solid rgba($color-accent-brass, 0.4);
+      background: rgba($color-accent-purple, 0.2);
+      border: 1px solid rgba($color-accent-purple, 0.4);
       color: #ffffff;
       padding: 0.35rem 0.9rem;
       border-radius: 50px;
@@ -405,9 +415,9 @@ $color-accent-sage-light: #eef2ef;
       .pulse-dot {
         width: 6px;
         height: 6px;
-        background: $color-accent-brass;
+        background: $color-accent-purple;
         border-radius: 50%;
-        box-shadow: 0 0 8px $color-accent-brass;
+        box-shadow: 0 0 8px $color-accent-purple;
       }
     }
 
@@ -421,7 +431,7 @@ $color-accent-sage-light: #eef2ef;
       letter-spacing: -0.01em;
 
       .gradient-text {
-        color: $color-accent-brass;
+        color: $color-accent-purple;
         font-weight: 300;
         font-style: italic;
       }
@@ -442,7 +452,7 @@ $color-accent-sage-light: #eef2ef;
       flex-wrap: wrap;
 
       .btn-primary {
-        background: $color-accent-brass;
+        background: $color-accent-purple;
         color: #ffffff;
         font-family: $font-display;
         font-weight: 600;
@@ -453,7 +463,7 @@ $color-accent-sage-light: #eef2ef;
         border-radius: 4px;
         text-decoration: none;
         transition: all 0.3s ease;
-        box-shadow: 0 4px 15px rgba($color-accent-brass, 0.25);
+        box-shadow: 0 4px 15px rgba($color-accent-purple, 0.25);
 
         &:hover {
           background: #ffffff;
@@ -548,7 +558,7 @@ $color-accent-sage-light: #eef2ef;
       &::after {
         content: "•";
         margin-left: 3rem;
-        color: $color-accent-brass;
+        color: $color-accent-purple;
       }
     }
   }
@@ -573,7 +583,7 @@ $color-accent-sage-light: #eef2ef;
       font-size: 0.75rem;
       font-weight: 800;
       letter-spacing: 0.15em;
-      color: $color-accent-brass;
+      color: $color-accent-purple;
       text-transform: uppercase;
       display: block;
       margin-bottom: 0.5rem;
@@ -589,7 +599,7 @@ $color-accent-sage-light: #eef2ef;
       .gradient-text {
         font-weight: 300;
         font-style: italic;
-        color: $color-accent-brass;
+        color: $color-accent-purple;
       }
     }
 
@@ -657,7 +667,7 @@ $color-accent-sage-light: #eef2ef;
             font-family: $font-display;
             font-size: 0.9rem;
             font-weight: 700;
-            color: $color-accent-brass;
+            color: $color-accent-purple;
             margin-bottom: 0.25rem;
             letter-spacing: 0.05em;
           }
@@ -682,7 +692,7 @@ $color-accent-sage-light: #eef2ef;
       &:hover {
         transform: translateY(-4px);
         box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-        border-color: $color-accent-brass;
+        border-color: $color-accent-purple;
 
         .image-wrapper img {
           transform: scale(1.04);
@@ -712,14 +722,14 @@ $color-accent-sage-light: #eef2ef;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    border-left: 2px solid $color-accent-brass;
+    border-left: 2px solid $color-accent-purple;
     padding-left: 2rem;
 
     .year-num {
       font-family: $font-display;
       font-size: clamp(4rem, 8vw, 6.5rem);
       font-weight: 900;
-      color: $color-accent-brass;
+      color: $color-accent-purple;
       line-height: 1;
     }
 
@@ -739,7 +749,7 @@ $color-accent-sage-light: #eef2ef;
       font-size: 0.75rem;
       font-weight: 800;
       letter-spacing: 0.15em;
-      color: $color-accent-brass;
+      color: $color-accent-purple;
       text-transform: uppercase;
       display: block;
       margin-bottom: 0.5rem;
@@ -772,7 +782,7 @@ $color-accent-sage-light: #eef2ef;
       transition: color 0.3s;
 
       &:hover {
-        color: $color-accent-brass;
+        color: $color-accent-purple;
       }
     }
   }
@@ -793,7 +803,7 @@ $color-accent-sage-light: #eef2ef;
       font-size: 0.75rem;
       font-weight: 800;
       letter-spacing: 0.15em;
-      color: $color-accent-brass;
+      color: $color-accent-purple;
       text-transform: uppercase;
       display: block;
       margin-bottom: 0.5rem;
@@ -824,7 +834,7 @@ $color-accent-sage-light: #eef2ef;
         font-family: $font-display;
         font-size: 2.2rem;
         font-weight: 300;
-        color: $color-accent-brass;
+        color: $color-accent-purple;
         margin-bottom: 1.5rem;
         line-height: 1;
       }
@@ -845,7 +855,7 @@ $color-accent-sage-light: #eef2ef;
       }
 
       &:hover {
-        border-color: $color-accent-brass;
+        border-color: $color-accent-purple;
         transform: translateY(-4px);
         box-shadow: 0 10px 25px rgba(0, 0, 0, 0.04);
       }
@@ -860,12 +870,12 @@ $color-accent-sage-light: #eef2ef;
   margin: 0 auto;
 
   .cta-card {
-    background: linear-gradient(135deg, $color-accent-sage 0%, darken($color-accent-sage, 15%) 100%);
+    background: linear-gradient(135deg, $color-accent-purple-dark 0%, darken($color-accent-purple-dark, 10%) 100%);
     border-radius: 8px;
     padding: 5rem 3rem;
     text-align: center;
     color: #ffffff;
-    box-shadow: 0 15px 35px rgba($color-accent-sage, 0.2);
+    box-shadow: 0 15px 35px rgba($color-accent-purple-dark, 0.2);
 
     .cta-title {
       font-family: $font-display;
@@ -884,7 +894,7 @@ $color-accent-sage-light: #eef2ef;
 
     .cta-btn {
       display: inline-block;
-      background: $color-accent-brass;
+      background: $color-accent-purple;
       color: #ffffff;
       font-family: $font-display;
       font-weight: 600;
@@ -895,7 +905,7 @@ $color-accent-sage-light: #eef2ef;
       border-radius: 4px;
       text-decoration: none;
       transition: all 0.3s ease;
-      box-shadow: 0 4px 15px rgba($color-accent-brass, 0.3);
+      box-shadow: 0 4px 15px rgba($color-accent-purple, 0.3);
 
       &:hover {
         background: #ffffff;
@@ -944,7 +954,7 @@ $color-accent-sage-light: #eef2ef;
         font-family: $font-display;
         font-size: 0.68rem;
         letter-spacing: 0.12em;
-        color: $color-accent-brass;
+        color: $color-accent-purple;
         margin-top: -0.1rem;
       }
     }
@@ -953,13 +963,13 @@ $color-accent-sage-light: #eef2ef;
       display: inline-flex;
       align-items: center;
       gap: 0.5rem;
-      background: rgba($color-accent-sage, 0.15);
-      border: 1px solid rgba($color-accent-sage, 0.3);
+      background: rgba($color-accent-teal, 0.15);
+      border: 1px solid rgba($color-accent-teal, 0.3);
       padding: 0.35rem 0.8rem;
       border-radius: 4px;
       font-size: 0.7rem;
       font-weight: 700;
-      color: #9cbca2;
+      color: #83c5be;
       text-transform: uppercase;
       letter-spacing: 0.05em;
 
@@ -1050,7 +1060,7 @@ $color-accent-sage-light: #eef2ef;
       transition: color 0.3s ease;
       
       &:hover {
-        color: $color-accent-brass;
+        color: $color-accent-purple;
         text-decoration: underline;
       }
     }
@@ -1063,7 +1073,7 @@ $color-accent-sage-light: #eef2ef;
 }
 
 .text-highlight {
-  color: $color-accent-brass !important;
+  color: $color-accent-purple !important;
   font-weight: 700;
 }
 
